@@ -1,6 +1,6 @@
 """
-Main script demonstrating the calculator module.
-Change the numbers below to see different results!
+Parent script running the calculator script.
+Change the numbers below
 """
 
 from calculator import add, subtract, multiply, divide
